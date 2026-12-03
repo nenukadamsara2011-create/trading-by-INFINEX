@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INFINEX — Trade Smart. Think Big. Grow Infinitely.</title>
+  <meta name="description" content="INFINEX — Professional trading services, market insights, trading education and consultation. Trade Smart. Think Big. Grow Infinitely." />
+  <meta name="keywords" content="INFINEX, trading services, forex, cryptocurrency, stocks, trading education, market analysis" />
+  <meta property="og:title" content="INFINEX — Premium Trading Services" />
+  <meta property="og:description" content="Professional trading services, market insights and education." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231769FF'/%3E%3Cpath d='M8 22 L14 14 L18 18 L24 8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<base target="_blank">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="INFINEX Home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="url(#logoGrad)"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop offset="0%" stop-color="#1769FF"/>
+                <stop offset="100%" stop-color="#00A3FF"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 22 L14 14 L18 18 L24 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">INFINEX</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#insights" class="nav-link">Market Insights</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-nav">Get Started <i data-lucide="arrow-right"></i></a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot"></span> Premium Trading Services
+        </div>
+        <h1 class="hero-title reveal">
+          YOUR TRADING JOURNEY STARTS WITH <span class="text-gradient">INFINEX.</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Explore professional trading services, market insights, and educational resources
+          designed to help you navigate the financial markets.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#services" class="btn btn-primary">EXPLORE OUR SERVICES <i data-lucide="trending-up"></i></a>
+          <a href="#contact" class="btn btn-outline">CONTACT US <i data-lucide="mail"></i></a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-value">24/7</span>
+            <span class="stat-label">Market Coverage</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">3+</span>
+            <span class="stat-label">Asset Classes</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Commitment</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="glass-card chart-card floating">
+          <div class="chart-card-header">
+            <div>
+              <span class="chart-card-label">INFINEX Index</span>
+              <span class="chart-card-value">Sample Chart</span>
+            </div>
+            <span class="badge-up"><i data-lucide="trending-up"></i> Demo</span>
+          </div>
+          <canvas id="heroMiniChart" height="180"></canvas>
+        </div>
+        <div class="glass-card mini-card mini-card-1 floating-slow">
+          <i data-lucide="bitcoin"></i>
+          <div><strong>Crypto</strong><span>Analysis</span></div>
+        </div>
+        <div class="glass-card mini-card mini-card-2 floating-slower">
+          <i data-lucide="line-chart"></i>
+          <div><strong>Forex</strong><span>Signals &amp; Insights</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse"><div class="wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ============ TICKER STRIP ============ -->
+  <div class="ticker-wrap" aria-label="Market categories">
+    <div class="ticker">
+      <span>FOREX <em>Major &amp; Minor Pairs</em></span><span>CRYPTOCURRENCY <em>BTC · ETH · Altcoins</em></span>
+      <span>STOCKS <em>Global Equities</em></span><span>COMMODITIES <em>Gold · Oil</em></span>
+      <span>INDICES <em>Global Benchmarks</em></span><span>EDUCATION <em>Trading Mastery</em></span>
+      <span>FOREX <em>Major &amp; Minor Pairs</em></span><span>CRYPTOCURRENCY <em>BTC · ETH · Altcoins</em></span>
+      <span>STOCKS <em>Global Equities</em></span><span>COMMODITIES <em>Gold · Oil</em></span>
+      <span>INDICES <em>Global Benchmarks</em></span><span>EDUCATION <em>Trading Mastery</em></span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">INFINEX — <span class="text-gradient">BUILT FOR GROWTH.</span></h2>
+        <p class="section-subtitle">A modern trading services brand focused on innovation, knowledge, professionalism, and customer satisfaction.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-card reveal">
+          <div class="icon-circle"><i data-lucide="globe"></i></div>
+          <h3>Who We Are</h3>
+          <p>INFINEX is a premium trading services company serving Sri Lankan and international customers. We combine professional market knowledge with modern tools to deliver trading services, education, and analysis you can trust.</p>
+        </div>
+        <div class="glass-card about-card reveal">
+          <div class="icon-circle"><i data-lucide="target"></i></div>
+          <h3>Our Mission</h3>
+          <p>Empowering traders with knowledge, professional services, and smarter trading opportunities — making trading-related knowledge and services more accessible to individuals everywhere.</p>
+        </div>
+        <div class="glass-card about-card reveal">
+          <div class="icon-circle"><i data-lucide="eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>To become a globally recognized trading services brand known for innovation, integrity, and the success of the traders we serve.</p>
+        </div>
+        <div class="glass-card about-card reveal">
+          <div class="icon-circle"><i data-lucide="gem"></i></div>
+          <h3>Our Values</h3>
+          <p>Integrity, transparency, continuous learning, and an uncompromising commitment to quality in everything we deliver to our clients.</p>
+        </div>
+        <div class="glass-card about-card reveal about-card-wide">
+          <div class="icon-circle"><i data-lucide="shield-check"></i></div>
+          <h3>Our Commitment</h3>
+          <p>We are committed to honest communication, professional service, and responsible trading education. INFINEX never promises guaranteed profits — we promise knowledge, professionalism, and dedicated support for your trading journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">Professional <span class="text-gradient">Trading Services</span></h2>
+        <p class="section-subtitle">Comprehensive solutions for every stage of your trading journey.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="banknote"></i></div>
+          <h3>Forex Trading Services</h3>
+          <p>Professional guidance across major, minor, and exotic currency pairs with market insights and trade support.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="bitcoin"></i></div>
+          <h3>Cryptocurrency Trading Services</h3>
+          <p>Navigate the digital asset markets with structured analysis, education, and professional consultation.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="candlestick-chart"></i></div>
+          <h3>Stock Market Trading Services</h3>
+          <p>Insights and support for trading global equities, from blue-chip stocks to emerging market opportunities.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="graduation-cap"></i></div>
+          <h3>Trading Education</h3>
+          <p>Structured learning programs covering market fundamentals, technical analysis, and trading psychology.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="bar-chart-3"></i></div>
+          <h3>Technical Market Analysis</h3>
+          <p>In-depth chart analysis, trend identification, and key level mapping across forex, crypto, and stocks.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="lightbulb"></i></div>
+          <h3>Trading Strategies</h3>
+          <p>Proven strategy frameworks for different market conditions, tailored to your goals and risk profile.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="shield"></i></div>
+          <h3>Risk Management Education</h3>
+          <p>Learn capital protection techniques, position sizing, and disciplined risk control for long-term trading.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+        <article class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="messages-square"></i></div>
+          <h3>Trading Consultation</h3>
+          <p>One-on-one professional consultation to help you build a personalized and disciplined trading approach.</p>
+          <a href="#contact" class="learn-more">Learn More <i data-lucide="arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARKET INSIGHTS ============ -->
+  <section class="section" id="insights">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Market Insights</span>
+        <h2 class="section-title">Markets at a <span class="text-gradient">Glance</span></h2>
+        <p class="section-subtitle">Interactive charts and market trend indicators across major asset classes.</p>
+        <p class="sample-note reveal"><i data-lucide="info"></i> The charts below use clearly labeled <strong>sample data for demonstration</strong>. Connect a live market API (e.g., Twelve Data, Alpha Vantage, Binance API) to display real-time prices. Never present invented prices as live market data.</p>
+      </div>
+
+      <div class="insights-tabs reveal">
+        <button class="tab-btn active" data-chart="forex"><i data-lucide="banknote"></i> Forex</button>
+        <button class="tab-btn" data-chart="crypto"><i data-lucide="bitcoin"></i> Crypto</button>
+        <button class="tab-btn" data-chart="stocks"><i data-lucide="line-chart"></i> Stocks</button>
+      </div>
+
+      <div class="glass-card chart-panel reveal">
+        <div class="chart-panel-header">
+          <div>
+            <h3 id="chartTitle">EUR/USD — Sample Trend</h3>
+            <span class="sample-badge">SAMPLE DATA</span>
+          </div>
+          <div class="chart-legend">
+            <span><i class="dot dot-blue"></i> Price</span>
+            <span><i class="dot dot-gold"></i> Moving Average</span>
+          </div>
+        </div>
+        <div class="chart-container"><canvas id="marketChart"></canvas></div>
+      </div>
+
+      <div class="market-cards">
+        <div class="glass-card market-card reveal">
+          <div class="market-card-head">
+            <i data-lucide="banknote"></i>
+            <h4>Forex Market</h4>
+          </div>
+          <p>The world's largest financial market, with over $7 trillion traded daily. We cover major pairs like EUR/USD, GBP/USD, and USD/JPY with professional analysis.</p>
+          <span class="tag">Major Pairs</span><span class="tag">Minors</span><span class="tag">Exotics</span>
+        </div>
+        <div class="glass-card market-card reveal">
+          <div class="market-card-head">
+            <i data-lucide="bitcoin"></i>
+            <h4>Cryptocurrency Market</h4>
+          </div>
+          <p>A 24/7 digital asset market led by Bitcoin and Ethereum. Highly volatile — our education-first approach helps you understand the risks and opportunities.</p>
+          <span class="tag">BTC</span><span class="tag">ETH</span><span class="tag">Altcoins</span>
+        </div>
+        <div class="glass-card market-card reveal">
+          <div class="market-card-head">
+            <i data-lucide="line-chart"></i>
+            <h4>Stock Market</h4>
+          </div>
+          <p>Global equities across US, European, and Asian exchanges. From index investing to individual stock analysis, we help you navigate equity markets.</p>
+          <span class="tag">US Markets</span><span class="tag">Indices</span><span class="tag">Dividends</span>
+        </div>
+      </div>
+
+      <div class="glass-card news-panel reveal">
+        <div class="news-panel-head">
+          <h3><i data-lucide="newspaper"></i> Market News &amp; Updates</h3>
+          <span class="sample-badge">SAMPLE CONTENT</span>
+        </div>
+        <div class="news-grid">
+          <article class="news-item">
+            <span class="news-date">Sample Update</span>
+            <h4>Central bank policy decisions remain a key driver of currency markets</h4>
+            <p>Interest rate expectations continue to shape forex volatility across major pairs.</p>
+          </article>
+          <article class="news-item">
+            <span class="news-date">Sample Update</span>
+            <h4>Institutional adoption trends in digital assets continue to evolve</h4>
+            <p>Market participants are watching regulatory developments and liquidity trends closely.</p>
+          </article>
+          <article class="news-item">
+            <span class="news-date">Sample Update</span>
+            <h4>Earnings season brings fresh momentum to global equities</h4>
+            <p>Corporate earnings reports are influencing sector rotation and index performance.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE ============ -->
+  <section class="section section-alt" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Why Choose <span class="text-gradient">INFINEX?</span></h2>
+        <p class="section-subtitle">The premium standard in trading services and education.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="glass-card why-card reveal">
+          <i data-lucide="award"></i><h3>Professional Service</h3>
+          <p>Every interaction is handled with the professionalism of an international fintech brand.</p>
+        </div>
+        <div class="glass-card why-card reveal">
+          <i data-lucide="heart-handshake"></i><h3>Customer-Focused Approach</h3>
+          <p>Your goals shape our service. We build solutions around your trading journey.</p>
+        </div>
+        <div class="glass-card why-card reveal">
+          <i data-lucide="brain-circuit"></i><h3>Modern Trading Knowledge</h3>
+          <p>Up-to-date strategies and analysis reflecting today's dynamic markets.</p>
+        </div>
+        <div class="glass-card why-card reveal">
+          <i data-lucide="lock"></i><h3>Transparency</h3>
+          <p>Honest communication with no false promises — only realistic, professional guidance.</p>
+        </div>
+        <div class="glass-card why-card reveal">
+          <i data-lucide="radar"></i><h3>Market Insights</h3>
+          <p>Timely analysis and commentary to keep you informed across asset classes.</p>
+        </div>
+        <div class="glass-card why-card reveal">
+          <i data-lucide="book-open"></i><h3>Continuous Learning</h3>
+          <p>Education is at our core — we grow as you grow.</p>
+        </div>
+        <div class="glass-card why-card reveal why-card-wide">
+          <i data-lucide="badge-check"></i><h3>Commitment to Quality</h3>
+          <p>From our educational content to our consultation services, INFINEX maintains an uncompromising standard of quality in everything we deliver.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOUNDER ============ -->
+  <section class="section" id="founder">
+    <div class="container">
+      <div class="founder-card glass-card reveal">
+        <div class="founder-photo">
+          <!-- Replace this placeholder with a real photo: <img src="assets/images/founder.jpg" alt="Nenuka Silva"> -->
+          <div class="photo-placeholder">
+            <span>NS</span>
+            <small>Founder Photo</small>
+          </div>
+          <div class="founder-badge"><i data-lucide="crown"></i> Founder &amp; Owner</div>
+        </div>
+        <div class="founder-info">
+          <span class="section-tag">Meet the Founder</span>
+          <h2>Nenuka Silva</h2>
+          <h4>Founder &amp; Owner of INFINEX</h4>
+          <p class="founder-quote">"INFINEX was founded by Nenuka Silva with a vision to build a modern trading services brand focused on innovation, knowledge, professionalism, and customer satisfaction. Our goal is to make trading-related knowledge and services more accessible to individuals."</p>
+          <div class="founder-points">
+            <span><i data-lucide="check-circle-2"></i> Vision-Driven Leadership</span>
+            <span><i data-lucide="check-circle-2"></i> Markets &amp; Innovation Focus</span>
+            <span><i data-lucide="check-circle-2"></i> Customer-First Philosophy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Clients <span class="text-gradient">Say</span></h2>
+        <p class="sample-note reveal"><i data-lucide="info"></i> The testimonials below are <strong>sample content for layout demonstration</strong>. Replace them with genuine client feedback once available.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <figure class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The trading education program gave me a solid foundation. The structured approach to risk management changed how I trade completely."</blockquote>
+          <figcaption>
+            <div class="avatar">SM</div>
+            <div><strong>Sample Client</strong><span>Forex Trader — Colombo</span></div>
+          </figcaption>
+          <span class="sample-badge">SAMPLE</span>
+        </figure>
+        <figure class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Professional consultation and honest guidance. INFINEX helped me build a disciplined trading plan that actually fits my goals."</blockquote>
+          <figcaption>
+            <div class="avatar">KD</div>
+            <div><strong>Sample Client</strong><span>Crypto Trader — Kandy</span></div>
+          </figcaption>
+          <span class="sample-badge">SAMPLE</span>
+        </figure>
+        <figure class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The market analysis is clear and professional. A trustworthy brand that genuinely focuses on education first."</blockquote>
+          <figcaption>
+            <div class="avatar">AP</div>
+            <div><strong>Sample Client</strong><span>Stock Investor — Galle</span></div>
+          </figcaption>
+          <span class="sample-badge">SAMPLE</span>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RISK DISCLOSURE ============ -->
+  <section class="risk-section">
+    <div class="container">
+      <div class="risk-box reveal">
+        <i data-lucide="alert-triangle"></i>
+        <div>
+          <h3>Risk Disclosure</h3>
+          <p>Trading financial markets involves risk. Past performance does not guarantee future results. INFINEX does not guarantee profits or risk-free trading. All trading decisions are made at your own discretion and risk. Please ensure you fully understand the risks involved before trading.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact Us</span>
+        <h2 class="section-title">Let's Start Your <span class="text-gradient">Trading Journey</span></h2>
+        <p class="section-subtitle">Reach out for services, consultation, or any questions. We typically respond within 24 hours.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="glass-card contact-card">
+            <i data-lucide="map-pin"></i>
+            <div><h4>Location</h4><p>Sri Lanka · Serving International Clients</p></div>
+          </div>
+          <div class="glass-card contact-card">
+            <i data-lucide="mail"></i>
+            <div><h4>Email</h4><p>info@infinex.example <span class="placeholder-note">(placeholder)</span></p></div>
+          </div>
+          <div class="glass-card contact-card">
+            <i data-lucide="phone"></i>
+            <div><h4>Phone / WhatsApp</h4><p>+94 XX XXX XXXX <span class="placeholder-note">(placeholder)</span></p></div>
+          </div>
+          <div class="contact-actions">
+            <a href="https://wa.me/94000000000" target="_blank" rel="noopener" class="btn btn-whatsapp"><i data-lucide="message-circle"></i> WhatsApp Us</a>
+            <a href="mailto:info@infinex.example" class="btn btn-outline"><i data-lucide="mail"></i> Email Us</a>
+          </div>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook" class="social-icon"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="Instagram" class="social-icon"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="Twitter / X" class="social-icon"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="LinkedIn" class="social-icon"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="YouTube" class="social-icon"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+94 XX XXX XXXX" />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="country">Country *</label>
+              <input type="text" id="country" name="country" placeholder="Your country" required />
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service…</option>
+              <option>Forex Trading Services</option>
+              <option>Cryptocurrency Trading Services</option>
+              <option>Stock Market Trading Services</option>
+              <option>Trading Education</option>
+              <option>Technical Market Analysis</option>
+              <option>Trading Strategies</option>
+              <option>Risk Management Education</option>
+              <option>Trading Consultation</option>
+            </select>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you…" required></textarea>
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            SEND MESSAGE <i data-lucide="send"></i>
+          </button>
+          <p class="form-note">
+            <i data-lucide="lock"></i> Your information is kept confidential and never shared with third parties.
+          </p>
+          <div class="form-success" id="formSuccess">
+            <i data-lucide="check-circle-2"></i>
+            <h4>Message Ready!</h4>
+            <p>Your message has been validated. To receive submissions by email, connect this form to a backend service (see instructions in script.js comments) or use a service like Formspree / EmailJS.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-mark">
+              <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="url(#logoGradF)"/>
+                <defs>
+                  <linearGradient id="logoGradF" x1="0" y1="0" x2="32" y2="32">
+                    <stop offset="0%" stop-color="#1769FF"/>
+                    <stop offset="100%" stop-color="#00A3FF"/>
+                  </linearGradient>
+                </defs>
+                <path d="M8 22 L14 14 L18 18 L24 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="logo-text">INFINEX</span>
+          </a>
+          <p class="footer-slogan">TRADE SMART. THINK BIG.<br/>GROW INFINITELY.</p>
+          <p class="footer-desc">Premium trading services, education, and market insights for Sri Lankan and international traders.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#insights">Market Insights</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Forex Trading</a>
+          <a href="#services">Crypto Trading</a>
+          <a href="#services">Stock Trading</a>
+          <a href="#services">Trading Education</a>
+          <a href="#services">Consultation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><i data-lucide="mail"></i> info@infinex.example</p>
+          <p><i data-lucide="phone"></i> +94 XX XXX XXXX</p>
+          <p><i data-lucide="map-pin"></i> Sri Lanka · Worldwide</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> INFINEX. All rights reserved. Founded by Nenuka Silva.</p>
+        <p class="footer-risk">Trading involves risk. Past performance does not guarantee future results.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
